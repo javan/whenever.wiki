@@ -7,5 +7,6 @@ _Feel free to add your name/company/site here._
 "Rendered Text":http://renderedtext.com on:
 * "Plakatt":http://plakatt.com
 
+"TheNetDuck":http://thenetduck.com on :
 * "Jobcept":https://www.jobcept.com - task orientated job board 
 * "TheRidePool.com":http://www.theridepool.com 
