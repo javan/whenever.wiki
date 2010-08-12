@@ -3,20 +3,20 @@ In your schedule.rb file you can specify the redirection options for your comman
 
 <pre>
   # adds ">> /path/to/file.log 2>&1" to all commands
-  set :output => '/path/to/file.log'
+  set :output, '/path/to/file.log'
 </pre>
 
 Or you can STDOUT and STDERR separately,
 
 <pre>
   # adds ">> cron.log 2> error.log" to all commands
-  set :output => {:error => 'error.log', :standard => 'cron.log'}
+  set :output, {:error => 'error.log', :standard => 'cron.log'}
 
   # adds ">> cron.log" to all commands
-  set :output => {:standard => 'cron.log'}
+  set :output, {:standard => 'cron.log'}
 
   # adds "2> error.log" to all commands
-  set :output => {:error => 'error.log'}
+  set :output, {:error => 'error.log'}
 </pre>
 
 Additionally you can set these values at the command level,
@@ -33,13 +33,13 @@ In all cases you can if you explicitly set the value of any output to 'nil' it w
 
 <pre>
   # adds ">> /dev/null 2>&1" to all commands
-  set :output => nil
-  set :output => {:error => nil, :standard => nil}
+  set :output, nil
+  set :output, {:error => nil, :standard => nil}
 
   # adds ">> /dev/null" to all commands
-  set :output => {:standard => nil}
+  set :output, {:standard => nil}
 
   # adds "2> /dev/null" to all commands
-  set :output => {:error => nil}
+  set :output, {:error => nil}
 </pre>
 </notextile>
