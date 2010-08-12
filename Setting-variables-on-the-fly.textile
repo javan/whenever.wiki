@@ -1,0 +1,9 @@
+If you wish to override variables in your schedule.rb file at runtime you can do so using the <code>--set</code> option. This is especially useful for changing your environment when deploying to a staging server or something similar.
+
+Example:
+
+<code>whenever --set environment=staging</code>
+
+You can set more than one variable by forming a query string. Make sure to use quotes.
+
+<code>whenever --set 'environment=staging&cron_log=/my/other/log.txt'</code>
