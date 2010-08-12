@@ -26,3 +26,6 @@ _Feel free to add your name/company/site here._
 
 "PlayCode":http://playcode.nl on:
 * "MemoTutor.com":http://memotutor.com - flashcards reloaded (to schedule sending email reminders)
+
+"Kablingy":http://kablingy.ie on:
+* "Overtake":http://overtakehq.com
