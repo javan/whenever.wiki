@@ -7,3 +7,16 @@ Example:
 You can set more than one variable by forming a query string. Make sure to use quotes.
 
 <code>whenever --set 'environment=staging&cron_log=/my/other/log.txt'</code>
+
+
+So you can define different tasks per environment:
+<pre><code>case @environment
+when 'production'
+  every 1.day, :at => "#{Time.parse('12:00 A').getlocal.strftime("%H:%M")}" do
+    runner "Company.send_later(:create_daily_stories!)"
+  end 
+when 'staging'
+  every 15.minutes do
+    command "thinking_sphinx_searchd  reindex"
+  end
+end</code></pre>
