@@ -35,3 +35,6 @@ Patrik Sundberg
 
 "Tim Morgan":http://seven1m.github.com/ on:
 * "OneBody":http://beonebody.com - social network and online directory for churches
+
+"Matthew Riley MacPherson":http://lonelyvegan.com/ on:
+* "Prey Fetcher":http://preyfetcher.com - Free iPhone Twitter notifications for Prowl users (used to schedule REST API polling tasks)
