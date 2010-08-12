@@ -1,6 +1,6 @@
 h2. The Basics  
 
-(1) Use the <code>set</code> command to define the path your application. This path will be prefixed to your script/runner and rake tasks that you define. If you're using Whenever with a Rails application, the RAILS_ROOT global will automatically be used as your path so you only need to set a path if you wish to override it.
+(1) Use the <code>set</code> command to define the path to your application. This path will be prefixed to your script/runner and rake tasks that you define. If you're using Whenever with a Rails application, the RAILS_ROOT global will automatically be used as your path so you only need to set a path if you wish to override it.
 
 (2) Define an <code>every</code> block with the frequency that you wish the enclosed tasks to run. Technically, the frequency is defined in seconds, but for clarity it's easier to define them with .minutes, .hours, .days, and .months.
 
