@@ -23,3 +23,14 @@ when 'staging'
     command "thinking_sphinx_searchd  reindex"
   end
 end</code></pre>
+
+Gotchas:
+
+In some situations, you must set the environment with a separate bash command, as seen in this cap task:
+
+<pre><code>
+  desc "Update the crontab file"
+  task :update_crontab, :roles => :db do
+    run "cd #{release_path}; whenever --set environment=staging; whenever --update-crontab #{application}"
+  end
+</code></pre>
