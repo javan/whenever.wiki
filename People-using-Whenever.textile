@@ -20,3 +20,6 @@ _Feel free to add your name/company/site here._
 * "Paris on Rails":http://paris.onrails.info
 * "Pixtrakk":http://www.pixtrakk.com
 * "World Assignment":http://www.worldassignment.com   
+
+"Missed Connections":http://www.missedconnections.com on:
+* "MissedConnections.com":http://www.missedconnections.com
