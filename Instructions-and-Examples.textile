@@ -1,0 +1,31 @@
+h2. The Basics  
+
+(1) Use the <code>set</code> command to define the path your application. This path will be prefixed to your script/runner and rake tasks that you define. If you're using Whenever with a Rails application, the RAILS_ROOT global will automatically be used as your path so you only need to set a path if you wish to override it.
+
+(2) Define an <code>every</code> block with the frequency that you wish the enclosed tasks to run. Technically, the frequency is defined in seconds, but for clarity it's easier to define them with .minutes, .hours, .days, and .months.
+
+(3) Inside your <code>every</code> block, define your <code>command</code>, <code>rake</code>, and <code>runner</code> tasks.
+
+<pre><code>
+set :path, '/var/www/apps/my_app' 
+
+every 10.minutes do
+  runner "MyModel.some_process"
+  rake "my:rake:task"  
+  command "/usr/bin/my_great_command" 
+end
+</code></pre>
+
+Will get translated to:
+
+<pre><code>
+0,10,20,30,40,50 * * * * /var/www/apps/my_app/script/runner -e production "MyModel.some_process"
+
+0,10,20,30,40,50 * * * * cd /var/www/apps/my_app && RAILS_ENV=production /usr/bin/env rake my:rake:task
+
+0,10,20,30,40,50 * * * * /usr/bin/my_great_command
+</code></pre>
+
+Whenever defaults to production environment, but can be set like: <code> set :environment, :whatever</code>
+
+The environment can also be set for each individual task: <code>runner "MyModel.some_process", :environment => :whatever</code>
