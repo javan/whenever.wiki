@@ -8,7 +8,9 @@ You can set more than one variable by forming a query string. Make sure to use q
 
 <code>whenever --set 'environment=staging&cron_log=/my/other/log.txt'</code>
 
-Use <code>--set cron_log=PATH</code> from the command-line to override any <code>set :output, PATH</code> calls in your schedule.rb (<code>--set output=PATH</code> DOES NOT work).
+A couple of notes:
+* Be aware of escaping and/or quoting when using <code>--set</code> with multiple key/value pairs (in other words, be careful with the "&").
+* Use <code>--set cron_log=PATH</code> from the command-line to override any <code>set :output, PATH</code> calls in your schedule.rb (<code>--set output=PATH</code> DOES NOT work).
 
 So you can define different tasks per environment:
 <pre><code>case @environment
