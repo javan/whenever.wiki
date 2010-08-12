@@ -1,1 +1,3 @@
 "Inkling, Inc.":http://inklingmarkets.com
+* "Inkling Markets":http://home.inklingmarkets.com
+* "Tgethr":http://tgethr.com
