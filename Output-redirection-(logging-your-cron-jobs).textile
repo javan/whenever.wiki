@@ -1,12 +1,14 @@
-== Output redirection
-
+<notextile>
 In your schedule.rb file you can specify the redirection options for your commands at a global or command level by setting the 'output' variable.
 
+<pre>
   # adds ">> /path/to/file.log 2>&1" to all commands
   set :output => '/path/to/file.log'
+</pre>
 
 Or you can STDOUT and STDERR separately,
 
+<pre>
   # adds ">> cron.log 2> error.log" to all commands
   set :output => {:error => 'error.log', :standard => 'cron.log'}
 
@@ -15,17 +17,21 @@ Or you can STDOUT and STDERR separately,
 
   # adds "2> error.log" to all commands
   set :output => {:error => 'error.log'}
+</pre>
 
 Additionally you can set these values at the command level,
 
+<pre>
   every 3.hours do
     runner "MyModel.some_process", :output => 'cron.log'     
     rake "my:rake:task", :output => {:error => 'error.log', :standard => 'cron.log'}
     command "/usr/bin/cmd"
   end  
+</pre>
 
 In all cases you can if you explicitly set the value of any output to 'nil' it will add a redirect to /dev/null
 
+<pre>
   # adds ">> /dev/null 2>&1" to all commands
   set :output => nil
   set :output => {:error => nil, :standard => nil}
@@ -35,3 +41,5 @@ In all cases you can if you explicitly set the value of any output to 'nil' it w
 
   # adds "2> /dev/null" to all commands
   set :output => {:error => nil}
+</pre>
+</notextile>
