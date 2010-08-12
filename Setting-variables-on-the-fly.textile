@@ -24,8 +24,6 @@ when 'staging'
   end
 end</code></pre>
 
-Gotchas:
-
 In some situations, you must set the environment with a separate bash command, as seen in this cap task:
 
 <pre><code>
