@@ -24,5 +24,5 @@ _Feel free to add your name/company/site here._
 "Missed Connections":http://www.missedconnections.com on:
 * "MissedConnections.com":http://www.missedconnections.com
 
-"PlayCode":http://playcode.nl
+"PlayCode":http://playcode.nl on:
 * "MemoTutor.com":http://memotutor.com - flashcards reloaded (to schedule sending email reminders)
