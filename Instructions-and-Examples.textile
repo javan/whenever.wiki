@@ -66,6 +66,4 @@ h2. Environment variables
 
 You can set environment variables using env :
 
-<pre><code>
-env :MAILTO, 'someb...@example.com
-</code></pre>
+<pre><code>env :MAILTO, 'someb...@example.com</code></pre>
