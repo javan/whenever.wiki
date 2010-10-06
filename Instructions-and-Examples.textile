@@ -70,7 +70,7 @@ Since the config file is a Ruby file you can do some pretty powerful things ther
 every :friday, :at => ('05'..'23').to_a.collect {|x| ["#{x}:00","#{x}:15","#{x}:30","#{x}:45"]}.flatten do
   runner "Message.process"
 end 
-</code></pre
+</code></pre>
 
 h2. Environment variables
 
