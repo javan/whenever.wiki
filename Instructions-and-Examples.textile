@@ -60,6 +60,18 @@ WIll get translated to:
 
 Which means the command will run every 2 days on the 4th hour at the 30th minute (4:30am).
 
+
+h2. Advanced timing
+
+Since the config file is a Ruby file you can do some pretty powerful things there. For instance the task below will run ever 15 minutes from 05:00 to 23:45 on Fridays.
+
+<pre><code>
+# extra processing of new messages on friday
+every :friday, :at => ('05'..'23').to_a.collect {|x| ["#{x}:00","#{x}:15","#{x}:30","#{x}:45"]}.flatten do
+  runner "Message.process"
+end 
+</code></pre
+
 h2. Environment variables
 
 You can set environment variables using env :
