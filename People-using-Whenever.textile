@@ -18,11 +18,12 @@ _Feel free to add your name/company/site here._
 * "Mugasha.com":https://mugasha.com - Electronic dance music streaming service.  
 
 "Nuxos Group.":http://www.nuxos.fr on:
-* "Didactibook":http://www.didactibook.com
+* "IziBook Store":http://www.izibook.com
 * "IziBook Eyrolles":http://izibook.eyrolles.com
-* "Paris on Rails":http://paris.onrails.info
+* "Didactibook":http://www.didactibook.com
 * "Pixtrakk":http://www.pixtrakk.com
 * "World Assignment":http://www.worldassignment.com   
+* "Paris on Rails":http://paris.onrails.info
 
 "Missed Connections":http://www.missedconnections.com on:
 * "MissedConnections.com":http://www.missedconnections.com
