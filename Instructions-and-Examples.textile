@@ -72,6 +72,18 @@ every :friday, :at => ('05'..'23').to_a.collect {|x| ["#{x}:00","#{x}:15","#{x}:
 end 
 </code></pre>
 
+h2. Environment specific tasks
+
+If you want tasks to run in specific environment, you can use the following syntax:
+
+<pre><code>
+if environment == 'demo'
+  every 1.hour do
+    runner "Message.process"
+  end
+end
+</code></pre>
+
 h2. Environment variables
 
 You can set environment variables using env :
