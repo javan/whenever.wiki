@@ -42,4 +42,7 @@ In all cases you can if you explicitly set the value of any output to 'nil' it w
   # adds "2> /dev/null" to all commands
   set :output, {:error => nil}
 </pre>
+
+NB: In Rails, the :output to get the files into the log directory is 'log/name_of_log.log'
+
 </notextile>
