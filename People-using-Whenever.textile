@@ -48,3 +48,10 @@ Patrik Sundberg
 * "Prey Fetcher":http://preyfetcher.com - Free iPhone Twitter notifications for Prowl users (used to schedule REST API polling tasks)
 
 "Global IT Creations":http://globalitcreations.com/ 
+
+"Ket Lai":http://www.ketlai.co.uk on:
+* "Generous":http://www.generous.org.uk
+* Various projects for "Oxford Centre for Healthcare Transformation":http://www.ocht.net/
+* "SHEBA":http://www.sustainabilityforhealth.org
+* "Catapult Magazine":http://www.catapultmagazine.com
+* and a few non-public apps
