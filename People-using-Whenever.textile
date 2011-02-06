@@ -53,6 +53,7 @@ Patrik Sundberg
 "Global IT Creations":http://globalitcreations.com/ 
 
 "Ket Lai":http://www.ketlai.co.uk on:
+* "Kjex":http://www.kjex.eu/
 * "Generous":http://www.generous.org.uk
 * Various projects for "Oxford Centre for Healthcare Transformation":http://www.ocht.net/
 * "SHEBA":http://www.sustainabilityforhealth.org
