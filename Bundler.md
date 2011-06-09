@@ -1,4 +1,4 @@
-If your using bundler with your project you are going to want to override the rake job type in your schedule.rb to use bundle exec rake.
+If your using bundler with your project you are going to want to override the rake job type in your schedule.rb to use **bundle exec rake**.
 
 schedule.rb:
 
