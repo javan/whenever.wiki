@@ -1,3 +1,4 @@
+*Welcome to the Whenever wiki!*
 "Bundler":https://github.com/javan/whenever/wiki/Bundler
 "Instructions and Examples":https://github.com/javan/whenever/wiki/Instructions-and-Examples
 "Output redirection aka logging your cron jobs":https://github.com/javan/whenever/wiki/Output-redirection-aka-logging-your-cron-jobs
