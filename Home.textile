@@ -1,3 +1,0 @@
-<code>
-Welcome to the whenever wiki!
-</code>
