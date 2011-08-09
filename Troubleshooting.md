@@ -12,3 +12,7 @@ You should find the following two lines inside ~/.bashrc of your user:
     [  -z "$PS1" ] && return
 
 The only fix is to comment them out.
+
+---
+
+If that still doesn't make things happen, you might try `whenever --clear-crontab`.  I don't have proof but it seems to have worked for me.
