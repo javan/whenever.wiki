@@ -62,3 +62,6 @@ Patrik Sundberg
 * "SHEBA":http://www.sustainabilityforhealth.org
 * "Catapult Magazine":http://www.catapultmagazine.com
 * and a few non-public apps
+
+"Wego":http://www.wego.com on:
+* "Wego":http://www.wego.com - travel search engine
