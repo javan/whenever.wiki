@@ -16,3 +16,11 @@ The only fix is to comment them out.
 ---
 
 If that still doesn't make things happen, you might try `whenever --clear-crontab`.  I don't have proof but it seems to have worked for me.
+
+### Job fails with cron not being able to find ruby in shell
+
+I discovered that my cron jobs were failing via the internal mail that is sent by cron. The error message indicated that the shell could not find any ruby in the environment. The solution is to include a PATH in the crontab above the job schedules.
+
+    PATH=/opt/local/ree/bin:/bin:/sbin:/whateverpathyouneed
+
+
