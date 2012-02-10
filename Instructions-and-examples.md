@@ -1,1 +1,1 @@
-גשדג
+ * You will find instructions and examples [in the root of whenever](https://github.com/javan/whenever)!
