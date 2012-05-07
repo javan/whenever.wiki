@@ -74,3 +74,6 @@ Patrik Sundberg
 
 "Wego":http://www.wego.com on:
 * "Wego":http://www.wego.com - travel search engine
+
+"Wall Street Online":http://www.wallstonline.net on:
+* "Wall Street Online":http://www.wallstonline.net - Virtual stock trading game
