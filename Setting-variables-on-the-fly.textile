@@ -33,12 +33,12 @@ In some situations, you must set the environment with a separate bash command, a
   end
 </code></pre>
 
+Sorry, the upper example does not work for me. The RAILS_ENV settings inside the cronjob was alway "production"... It seems that capistrano handle your exampe as two whenever calls where the second one does not know anything about the settings you did in the first whenever call ...
+
 <pre><code>
 just my two cents ;-)
 
-the upper example does not work for me. The RAILS_ENV settings insite the cronjob was alway "production"...
-
-but if I change line:
+If I change line:
 run "cd #{release_path}; whenever --set environment=staging; whenever --update-crontab #{application}"
 
 to:
