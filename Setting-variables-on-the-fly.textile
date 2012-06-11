@@ -32,3 +32,17 @@ In some situations, you must set the environment with a separate bash command, a
     run "cd #{release_path}; whenever --set environment=staging; whenever --update-crontab #{application}"
   end
 </code></pre>
+
+<pre><code>
+just my two cents ;-)
+
+the upper example does not work for me. The RAILS_ENV settings insite the cronjob was alway "production"...
+
+but if I change line:
+run "cd #{release_path}; whenever --set environment=staging; whenever --update-crontab #{application}"
+
+to:
+run "cd #{release_path}; whenever --set environment=#{rails_env} --update-crontab #{application}_#{rails_env}"
+
+it works perfect. ( _#{rails_env} at the end is not necessary but it helps during debugging...
+</code></pre>
