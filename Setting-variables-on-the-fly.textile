@@ -45,4 +45,7 @@ to:
 run "cd #{release_path}; whenever --set environment=#{rails_env} --update-crontab #{application}_#{rails_env}"
 
 it works perfect. ( _#{rails_env} at the end is not necessary but it helps during debugging...
+
+cheers, 
+    Brande
 </code></pre>
