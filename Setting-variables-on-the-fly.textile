@@ -46,6 +46,18 @@ run "cd #{release_path}; whenever --set environment=#{rails_env} --update-cronta
 
 it works perfect. ( _#{rails_env} at the end is not necessary but it helps during debugging...
 
+Example recipe for webistrano:
+
+Name, Description: What ever you like...
+Body:
+namespace :deploy do
+     task :update_crontab, :roles => :worker do
+           run "cd #{release_path}; whenever --set environment=#{rails_env} --update-crontab #{application}_#{rails_env}"
+     end
+end
+after 'deploy:symlink', 'deploy:update_crontab'
+
+
 cheers, 
     Brande
 </code></pre>
