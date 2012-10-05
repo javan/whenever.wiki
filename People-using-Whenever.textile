@@ -1,6 +1,6 @@
 _Feel free to add your name/company/site here._
 
-"HALL":https://HALL.com
+"HALL.com":https://HALL.com
 
 "10,000ft":http://www.10000ft.com
 
