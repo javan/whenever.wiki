@@ -1,5 +1,7 @@
 _Feel free to add your name/company/site here._
 
+"uQuery.com - The AppStore Search Engine":http://www.uquery.com
+
 "Zapping.io":http://www.zapping.io
 
 "HALL.com":https://HALL.com
