@@ -81,6 +81,9 @@ Patrik Sundberg
 "Wego":http://www.wego.com on:
 * "Wego":http://www.wego.com - travel search engine
 
+"Tripsta":http://www.tripsta.net on:
+* "Tripsta":http://www.tripsta.net - online travel agency
+
 "Wall Street Online":http://www.wallstonline.net on:
 * "Wall Street Online":http://www.wallstonline.net - Virtual stock trading game
 
