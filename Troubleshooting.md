@@ -23,6 +23,6 @@ I discovered that my cron jobs were failing via the internal mail that is sent b
 
     PATH=/opt/local/ree/bin:/bin:/sbin:/whateverpathyouneed
 
-You can also set the PATH in your schedule.rb
+You can also set the PATH in your schedule.rb by overriding the :job_template.
 
-    env :PATH, '/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin'
+    set :job_template, "bash -l -c 'export PATH=$PATH:/usr/local/bin ; :job'"
