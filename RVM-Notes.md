@@ -8,3 +8,5 @@
 > http://wayneeseguin.beginrescueend.com/2010/08/22/ruby-environment-version-manager-rvm-1-0-0/
 
 [[https://github.com/javan/whenever/issues#issue/110]]
+
+The reason that the processes are hanging is because whenever generates crontab entries that first cd into the **release path**.  So /u/apps/my_app/releases/201302121406 instead of /u/apps/my_app/current.  By cd'ing into the release path RVM believes the .rvmrc file is unknown (even though we both know it really isn't).  And since it's unknown, RVM is going to prompt you to trust it.  At which point it hangs.
