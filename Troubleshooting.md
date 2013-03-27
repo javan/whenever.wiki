@@ -26,3 +26,16 @@ I discovered that my cron jobs were failing via the internal mail that is sent b
 You can also set the PATH in your schedule.rb
 
     env :PATH, '/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin'
+
+### Problems during a capistrano deployment
+
+If you have problems with Whenever failing to run after adding to a project and then deploying, it's likely because it's trying to run before bundler. You should ensure you're using the latest bundler and then require whenever after bundler in your deploy.rb
+
+If that doesn't work or isn't possible you can do something similar to the following: (See thread on PR 324 - https://github.com/javan/whenever/pull/324)
+
+    # manual to influence later execution time
+    #require 'whenever/capistrano'
+    require 'whenever/capistrano/recipes'
+
+    after "deploy:finalize_update",  "whenever:update_crontab"
+    after "deploy:rollback", "whenever:update_crontab"
