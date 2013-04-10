@@ -100,4 +100,4 @@ Patrik Sundberg
 
 "Map Tactic":http://maptactic.com - A collaborative tactical, and training application targeted at MMORPG gamers who compete in team skirmishes.
 
-"ComparaDentistas":https://www.comparadentistas.com
+"ComparaDentistas":https://www.comparadentistas.com - The Spanish #1 price comparison of treatment dentals 
