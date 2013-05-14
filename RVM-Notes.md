@@ -29,5 +29,8 @@ If you don't want to set `rvm_trust_rvmrcs_flag=1` the following works for me fo
         job_type :script, "{ cd #{@current_path} > /dev/null; } && RAILS_ENV=:environment bundle exec script/:task :output"
         job_type :runner, "{ cd #{@current_path} > /dev/null; } && RAILS_ENV=:environment bundle exec rails runner ':task' :output"
 
-The `{ cd #{@current_path} > /dev/null; }` bit will result in cd'ing to to the 'current' direction of your application.  The braces and redirection are there to suppress RVM's output of "using ruby@gemset" notification. 
+The `{ cd #{@current_path} > /dev/null; }` bit will result in cd'ing to to the 'current' direction of your application.  The braces and redirection are there to suppress RVM's output of "using ruby@gemset" notification.
 
+## If all else fails
+
+If you are still having problems with your cron jobs not executing or bash not accepting your .rvmrc file, you can try using the modified version of whenever located at [[https://github.com/Insomniware/whenever]] The modifications were made so that it calls `rvm use` before cd'ing into the release path. There might be other ways around it but for me ([supernova32](https://github.com/supernova32)) it works the best with my setup. You might find it useful, too. 
