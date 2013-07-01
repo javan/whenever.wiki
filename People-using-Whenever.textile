@@ -1,6 +1,6 @@
 _Feel free to add your name/company/site here._
 
-"MovieLaLa.com":http://movielala.com
+"MovieLaLa.com - Social Network for movie fans":http://movielala.com
 
 "uQuery.com - The AppStore Search Engine":http://www.uquery.com
 
