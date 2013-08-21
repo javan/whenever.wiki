@@ -27,6 +27,20 @@ You can also set the PATH in your schedule.rb
 
     env :PATH, '/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin'
 
+I had a similar issue in my production environment (WebFaction) and used "env" to set several Environment Variables before cron runs my Ruby methods.
+
+    env 'GEM_HOME','/home/web_faction_username/webapps/web_faction_app_name/gems'
+    env 'RUBY_LIB','/home/web_faction_username/webapps/web_faction_app_name/rails_root_dir/lib'
+    env 'PATH','/home/web_faction_username/webapps/web_faction_app_name/bin:/usr/local/bin:/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/sbin:/home/web_faction_username/bin'
+
+If you are using "set environment=" when using the whenever command, this configuration can be nested nicely to make it environment-specific using:
+
+    case @environment
+      when 'production'
+      ...
+      end
+    end
+
 ### Problems during a capistrano deployment
 
 If you have problems with Whenever failing to run after adding to a project and then deploying, it's likely because it's trying to run before bundler. You should ensure you're using the latest bundler and then require whenever after bundler in your deploy.rb
