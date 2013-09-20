@@ -1,6 +1,6 @@
 _Feel free to add your name/company/site here._
 
-"SN1P.com - Microcoding platform":http://sn1p.com
+"SN1P - Microcoding platform":http://sn1p.com
 
 "MovieLaLa.com - Social Network for movie fans":http://movielala.com
 
