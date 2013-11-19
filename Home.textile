@@ -3,5 +3,7 @@
 "Output redirection aka logging your cron jobs":https://github.com/javan/whenever/wiki/Output-redirection-aka-logging-your-cron-jobs
 "People using Whenever":https://github.com/javan/whenever/wiki/People-using-Whenever
 "RVM Notes":https://github.com/javan/whenever/wiki/RVM-Notes
+"Sending Emails":https://github.com/javan/whenever/wiki/Sending-Emails
 "Setting variables on the fly":https://github.com/javan/whenever/wiki/Setting-variables-on-the-fly
 "Troubleshooting":https://github.com/javan/whenever/wiki/Troubleshooting
+"Using Whenever on AWS Elastic Beanstalk":https://github.com/javan/whenever/wiki/Using-Whenever-on-AWS-Elastic-Beanstalk
