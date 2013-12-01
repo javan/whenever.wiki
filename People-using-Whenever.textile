@@ -111,3 +111,5 @@ Patrik Sundberg
 "ComparaDentistas":https://www.comparadentistas.com - The Spanish #1 price comparison of treatment dentals 
 
 "pictrs.com":https://www.pictrs.com - Europe's #1 in webshops for photographers
+
+"Kicksend":http://kicksend.com
