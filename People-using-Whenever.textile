@@ -113,3 +113,5 @@ Patrik Sundberg
 "pictrs.com":https://www.pictrs.com - Europe's #1 in webshops for photographers
 
 "Kicksend":http://kicksend.com
+
+"Oneflare":https://www.oneflare.com - Local services made easy.
