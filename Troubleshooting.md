@@ -30,7 +30,8 @@ You can also set the PATH in your schedule.rb
     env :PATH, '/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin'
 
 So you do not have to retype your PATH, you could write this in schedule.rb:
-    env :PATH, ENV['PATH']
+
+`env :PATH, ENV['PATH']`
 
 I had a similar issue in my production environment (WebFaction) and used "env" to set several Environment Variables before cron runs my Ruby methods.
 
