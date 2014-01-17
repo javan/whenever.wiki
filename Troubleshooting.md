@@ -19,13 +19,18 @@ If that still doesn't make things happen, you might try `whenever --clear-cronta
 
 ### Job fails with cron not being able to find ruby in shell
 
-I discovered that my cron jobs were failing via the internal mail that is sent by cron. The error message indicated that the shell could not find any ruby in the environment. The solution is to include a PATH in the crontab above the job schedules.
+I discovered that my cron jobs were failing via the internal mail that is sent by cron. The error message indicated that the shell could not find any ruby in the environment: /usr/bin/env: ruby: No such file or directory
+
+The solution is to include a PATH in the crontab above the job schedules.
 
     PATH=/opt/local/ree/bin:/bin:/sbin:/whateverpathyouneed
 
 You can also set the PATH in your schedule.rb
 
     env :PATH, '/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin'
+
+So you do not have to retype your PATH, you could write this in schedule.rb:
+    env :PATH, ENV['PATH']
 
 I had a similar issue in my production environment (WebFaction) and used "env" to set several Environment Variables before cron runs my Ruby methods.
 
