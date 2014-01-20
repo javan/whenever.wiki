@@ -115,3 +115,5 @@ Patrik Sundberg
 "Kicksend":http://kicksend.com
 
 "Oneflare":https://www.oneflare.com - Local services made easy.
+
+"TinyGoodz":http://tinygoodz.com - Boost customer feedback & business reputation with SMS
