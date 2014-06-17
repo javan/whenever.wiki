@@ -117,3 +117,5 @@ Patrik Sundberg
 "Oneflare":https://www.oneflare.com - Local services made easy.
 
 "TinyGoodz":http://tinygoodz.com - Boost customer feedback & business reputation with SMS
+
+"citypulse":http://citypulse.io - real-time visualization of everything meaningful happening in a city.
