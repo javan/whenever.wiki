@@ -1,3 +1,0 @@
-"Whenever-elasticbeanstalk":https://github.com/dignoe/whenever-elasticbeanstalk is an extension gem to Whenever that automatically ensures that one instance in an "AWS Elastic Beanstalk":http://aws.amazon.com/elasticbeanstalk/ environment is set as leader. This allows you to run cron jobs on all instances, or just on the leader. This is required since Elastic Beanstalk may start or stop any instance as it scales up or down.
-
-Note: this gem is currently not being actively developed.
