@@ -6,6 +6,8 @@ In your schedule.rb file you can specify the redirection options for your comman
   set :output, '/path/to/file.log'
 ```
 
+`Rails.root` and `RAILS_ROOT` will be unavailable, see [here] for alternative approaches.
+
 Or you can STDOUT and STDERR separately,
 
 ```ruby
