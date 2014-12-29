@@ -121,3 +121,7 @@ Patrik Sundberg
 "citypulse":http://citypulse.io - real-time visualization of everything meaningful happening in a city.
 
 "Quaderno.io":http://quaderno.io - Invoice generator and billing management for Stripe
+
+"CampaignCoach":https://campaigncoa.ch - AdWords reports in seconds
+
+"Bordfolio":https://bordfolio.nl - School planboard and student portfolio.
