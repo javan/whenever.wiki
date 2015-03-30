@@ -130,4 +130,4 @@ Patrik Sundberg
 
 "INRTracker":http://inrtracker.com - The definitive personal health management tool designed for Warfarin patients. 
 
-"Viki":http://www.viki.com on - Global TV
+"Viki":http://www.viki.com - Global TV
