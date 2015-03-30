@@ -129,3 +129,6 @@ Patrik Sundberg
 "Bordfolio":https://bordfolio.nl - School planboard and student portfolio.
 
 "INRTracker":http://inrtracker.com - The definitive personal health management tool designed for Warfarin patients. 
+
+"Viki":http://www.viki.com on:
+* "Viki":http://viki.com - global TV
