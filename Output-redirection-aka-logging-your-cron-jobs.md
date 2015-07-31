@@ -6,7 +6,7 @@ In your schedule.rb file you can specify the redirection options for your comman
   set :output, '/path/to/file.log'
 ```
 
-`Rails.root` and `RAILS_ROOT` will be unavailable, however `Whatever.path` (or just `path`) will deliver the Rails root path in most cases. Alternatively, if you want to access environment or application config values, simply add 
+`Rails.root` and `RAILS_ROOT` will be unavailable, however `Whenever.path` (or just `path`) will deliver the Rails root path in most cases. Alternatively, if you want to access environment or application config values, simply add 
 ```ruby 
 # makes Rails.root as well as other environment specific Rails.application.config values available
 require File.expand_path(File.dirname(__FILE__) + "/environment")
