@@ -36,6 +36,12 @@ Additionally you can set these values at the command level,
   end  
 ```
 
+If you need to pipe output into a command, e.g. syslog (`logger`), use a lambda:
+
+```ruby
+set :output, lambda { "2>&1 | logger -t whenever_cron" }
+```
+
 In all cases you can if you explicitly set the value of any output to 'nil' it will add a redirect to /dev/null
 
 ```ruby
