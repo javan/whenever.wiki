@@ -2,23 +2,23 @@ _Feel free to add your name/company/site here._
 
 "Bounce Plan":https://bounceplan.com - Travel Organizing Tools for the Frequent Traveler
 
-"VarageSale - Buy & Sell with your local community":http://www.varagesale.com
+"VarageSale":http://www.varagesale.com - Buy & Sell with your local community
 
-"Schoolze - Building Memorable Classrooms":https://schoolze.com
+"Schoolze":https://schoolze.com - Building Memorable Classrooms
 
-"RapPad - Write And Share Songs Online":https://rappad.co
+"RapPad":https://rappad.co - Write And Share Songs Online
 
-"Filepicker - #1 File Handler":https://filepicker.com
+"Filepicker":https://filepicker.com - #1 File Handler
 
-"Liquid - Mobile App Analytics & Personalization":https://onliquid.com
+"Liquid":https://onliquid.com - Mobile App Analytics & Personalization
 
-"SN1P - Microcoding platform":http://sn1p.com
+"SN1P":http://sn1p.com - Microcoding platform
 
-"MovieLaLa.com - Social Network for movie fans":http://movielala.com
+"MovieLaLa.com":http://movielala.com - Social Network for movie fans
 
-"uQuery.com - The AppStore Search Engine":http://www.uquery.com
+"uQuery.com":http://www.uquery.com - The AppStore Search Engine
 
-"TargetPattern - machine learning social ads":http://targetpattern.com
+"TargetPattern":http://targetpattern.com - machine learning social ads
 
 "Zapping.io":http://www.zapping.io
 
