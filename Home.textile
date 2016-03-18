@@ -7,3 +7,4 @@
 "Setting variables on the fly":https://github.com/javan/whenever/wiki/Setting-variables-on-the-fly
 "Troubleshooting":https://github.com/javan/whenever/wiki/Troubleshooting
 "Using Whenever on AWS Elastic Beanstalk":https://github.com/javan/whenever/wiki/Using-Whenever-on-AWS-Elastic-Beanstalk
+"Exclusive cron task lock with flock":https://github.com/javan/whenever/wiki/Exclusive-cron-task-lock-with-flock
