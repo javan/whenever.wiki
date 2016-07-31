@@ -1,11 +1,34 @@
 <notextile>
-In your schedule.rb file you can specify the redirection options for your commands at a global or command level by setting the 'output' variable.
-
+In your schedule.rb file you can specify the redirection options for your commands at a global or command level   
+by setting the 'output' variable.  
+This example is global level:  
 ```ruby
   # adds ">> /path/to/file.log 2>&1" to all commands
   set :output, '/path/to/file.log'
 ```
+and you should put this global level `set :output` above your job definition, otherwise it wouldn't work  
+Example:  
 
+```Ruby
+# This work
+set :output, {:error => '~/Desktop/z.error.log', :standard => '~/Desktop/z.standard.log'}
+
+every 1.minute do
+  command "python ~/Desktop/whe/config/z.py"
+end
+```
+
+
+```Ruby
+every 1.minute do
+  command "python ~/Desktop/whe/config/z.py"
+end
+
+# This won't work
+set :output, {:error => '~/Desktop/z.error.log', :standard => '~/Desktop/z.standard.log'}
+```
+
+<br/>
 `Rails.root` and `RAILS_ROOT` will be unavailable, however `Whenever.path` (or just `path`) will deliver the Rails root path in most cases. Alternatively, if you want to access environment or application config values, simply add 
 ```ruby 
 # makes Rails.root as well as other environment specific Rails.application.config values available
