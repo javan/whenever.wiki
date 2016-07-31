@@ -1,6 +1,5 @@
 <notextile>
-In your schedule.rb file you can specify the redirection options for your commands at a global or command level   
-by setting the 'output' variable.  
+In your schedule.rb file you can specify the redirection options for your commands at a global or command level by setting the 'output' variable.  
 This example is global level:  
 ```ruby
   # adds ">> /path/to/file.log 2>&1" to all commands
