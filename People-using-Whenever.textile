@@ -149,3 +149,5 @@ Patrik Sundberg
 "GoNoodle":https://www.gonoodle.com - Free brain breaks for teachers and parents!
 
 "Exoprise CloudReady":http://www.exoprise.com - Monitoring for cloud services like Office 365, Salesforce and more
+
+"PriceLab":http://www.pricelab.co/ - Price Intelligence for brands and retailers
