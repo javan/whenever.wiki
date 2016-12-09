@@ -1,5 +1,7 @@
 _Feel free to add your name/company/site here._
 
+"Moopio":http://moopio.com - News Social Stats
+
 "ChartPen":https://chartpen.com - Chart organizer for successful traders
 
 "Weebrix":http://weebrix.com - Cloud based website builder for the real estate sector
