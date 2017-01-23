@@ -153,3 +153,5 @@ Patrik Sundberg
 "Exoprise CloudReady":http://www.exoprise.com - Monitoring for cloud services like Office 365, Salesforce and more
 
 "PriceLab":http://www.pricelab.co/ - Price Intelligence for brands and retailers
+
+"WeDigitalGarden":http://www.digitalgarden.fr/ - French Digital Factory
