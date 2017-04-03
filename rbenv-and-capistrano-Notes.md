@@ -47,7 +47,7 @@ This way, `whenever` will be executed with the right ruby in capistrano, and you
 
 ## [mdesantis](https://github.com/mdesantis)' solution
 
-The solution uses `rbenv exec`:
+This solution uses `rbenv exec`:
 
 * config/deploy.rb
 
