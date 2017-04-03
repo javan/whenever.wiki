@@ -44,3 +44,32 @@ env 'RBENV_VERSION', rbenv_version
 ```
 
 This way, `whenever` will be executed with the right ruby in capistrano, and your scheduled actions will run with the right ruby version from rbenv, as specified in your capistrano config
+
+## [mdesantis](https://github.com/mdesantis)' solution
+
+The solution uses `rbenv exec`:
+
+* config/deploy.rb
+
+```ruby
+
+# Whenever config
+set :whenever_environment, fetch(:stage)
+set :whenever_identifier, "#{fetch(:application)}_#{fetch(:stage)}"
+set :whenever_variables, -> do
+  "'environment=#{fetch :whenever_environment}" \
+  "&rbenv_root=#{fetch :rbenv_path}'"
+end
+```
+
+* config/schedule.rb
+
+```ruby
+
+# Whenever config
+if defined? rbenv_root
+  job_type :rake,    %{cd :path && :environment_variable=:environment :rbenv_root/bin/rbenv exec bundle exec rake :task --silent :output}
+  job_type :runner,  %{cd :path && :rbenv_root/bin/rbenv exec bundle exec rails runner -e :environment ':task' :output}
+  job_type :script,  %{cd :path && :environment_variable=:environment :rbenv_root/bin/rbenv exec bundle exec script/:task :output}
+end
+```
