@@ -28,7 +28,8 @@ end
 set :output, {:error => '~/Desktop/z.error.log', :standard => '~/Desktop/z.standard.log'}
 ```
 
-<br/>
+<br />
+
 `Rails.root` and `RAILS_ROOT` will be unavailable, however `Whenever.path` (or just `path`) will deliver the Rails root path in most cases. Alternatively, if you want to access environment or application config values, simply add
 
 ```ruby 
