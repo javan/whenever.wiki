@@ -81,6 +81,11 @@ In all cases you can if you explicitly set the value of any output to 'nil' it w
   set :output, {:error => nil}
 ```
 
-NB: In Rails, the :output to get the files into the log directory is `log/name_of_log.log` (?)
+In Rails, to get log file into the logs directory you can use
+
+```ruby
+  set :output, "#{path}/logs/cron.log"
+```
+
 
 </notextile>
