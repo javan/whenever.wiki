@@ -84,7 +84,7 @@ In all cases you can if you explicitly set the value of any output to 'nil' it w
 In Rails, to get log file into the logs directory you can use
 
 ```ruby
-  set :output, "#{path}/logs/cron.log"
+  set :output, "#{path}/log/cron.log"
 ```
 
 
