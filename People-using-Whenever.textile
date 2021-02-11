@@ -152,3 +152,5 @@ Patrik Sundberg
 "PriceLab":http://www.pricelab.co/ - Price Intelligence for brands and retailers
 
 "WeDigitalGarden":http://www.digitalgarden.fr/ - French Digital Factory
+
+"Rhino":https://www.sayrhino.com - Security deposit insurance
