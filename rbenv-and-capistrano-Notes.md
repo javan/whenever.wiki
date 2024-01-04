@@ -73,3 +73,7 @@ if @rbenv_root
   job_type :script,  %{cd :path && :environment_variable=:environment :rbenv_root/bin/rbenv exec bundle exec script/:task :output}
 end
 ```
+
+## [mvz](https://github.com/mvz)'s solution
+
+By default, `whenever` runs tasks with `bash -l -c ...`. This is configured using `:job_template`. This runs the job inside a login shell, which means `~/.bash_profile` is loaded if present. Because of this, initializing `rbenv` inside `~/.bash_profile` (instead of the usual `~/.bashrc`) makes rbenv work inside the cron jobs.
